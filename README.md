@@ -131,4 +131,5 @@ Open hardware & procurement engineering reference maintained by **[KEYLINKS TECH
 
 - **Official Website**: https://keylinks-tech.com/ ([BOM & Shortage Sourcing](https://keylinks-tech.com/services.html))
 - **Russian / CIS Desk**: https://keylinks-tech.com/ru/ ([Отправить запрос RFQ](https://keylinks-tech.com/ru/contact.html))
+- **LinkedIn Company Page**: https://www.linkedin.com/company/keylinks-tech
 - **Email**: `enlin@keylinks-tech.com` · **Telegram**: `@keylinks_sales`
